@@ -99,6 +99,30 @@ Such a device was manufactured and tested on 20 able-bodied individuals. 18 of t
 
 The device demonstrated a turn-on delay time of 14ns and a turn-off delay time of 50ns [22]. It required only 12V to operate and the manufacturing cost of each dot was $0.80. Table 2 shows the comparison between electro-cutaneous stimulations and conventional actuating techniques.
 ![](https://ieeexplore.ieee.org/mediastore_new/IEEE/content/media/7592497/7606880/7606935/7606935-fig-5-source-small.gif)
+## Bibliography:
+[1] A Comparative analysis of Braille Generation Technologies;https://ieeexplore.ieee.org/document/7606935
+
+[2] A Comparative analysis of Braille Generation;Technologies;https://www.researchgate.net/publication/309499976_A_comparative_analysis_of_Braille_generation_technologies
+
+[3]Braille Generator And Converter;https://patents.google.com/patent/US20170084201A1/en
+
+[4]Image:1.https://fontmeme.com/images/Braille-Alphabet-550x466.png
+
+2.http://www.flying-blind.com/images/238.jpg
+
+3.https://ww1.prweb.com/prfiles/2012/04/25/9734852/basic_v4_03_72dpi.jpg
+
+4.http://enabled.in/wp/wp-content/uploads/2015/03/duxbury-systems-dbt-braille-software.jpg
+
+5.https://www.quantumrlv.com.au/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/e/l/elbrailleg2_small__1.png
+
+6.https://ieeexplore.ieee.org/mediastore_new/IEEE/content/media/7592497/7606880/7606935/7606935-fig-5-source-small.gif
+
+7.https://csharpcorner-mindcrackerinc.netdna-ssl.com/article/braille-language-using-arduino/Images/arduinooo.jpg
+
+
+
+
 
 
 
