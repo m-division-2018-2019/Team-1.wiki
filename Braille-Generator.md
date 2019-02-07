@@ -8,27 +8,7 @@ https://fontmeme.com/images/Braille-Alphabet-550x466.png
 ## The Existing Solutions:
 ### 1.Refreshable Braille Display
 A braille display device operates by lowering and raising different combinations of pins electronically to produce in braille what appears on a portion of the computer screen. A braille display device connects to a standard computer with a special cable. It takes information appearing on the computer screen, translates it and displays it in braille, a line at a time. A line of refreshable braille consists of a series of electronically-driven pins that pop up to form braille characters. As the cursor on the screen moves across a line or down the page, the line of braille characters changes to reflect what is currently under or near the cursor. This ever-changing line of braille is called refreshable. Refreshable Braille is available on some portable Braille Note talking devices, or on a full 20, 40, or 80 character device that attaches in front of the keyboard on a standard computer. The refreshable braille display provides direct access to information, giving the student the ability to check format, spacing and spelling and is quiet in comparison to a braille writer or embosser.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+http://www.flying-blind.com/images/238.jpg
 
 
 
