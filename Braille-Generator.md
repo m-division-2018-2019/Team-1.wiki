@@ -98,7 +98,7 @@ Important design criteria for refreshable braille displays is cost effectiveness
 Such a device was manufactured and tested on 20 able-bodied individuals. 18 of the 20 individuals were able to distinguish between the distinct dots of the braille cells.
 
 The device demonstrated a turn-on delay time of 14ns and a turn-off delay time of 50ns [22]. It required only 12V to operate and the manufacturing cost of each dot was $0.80. Table 2 shows the comparison between electro-cutaneous stimulations and conventional actuating techniques.
-https://ieeexplore.ieee.org/mediastore_new/IEEE/content/media/7592497/7606880/7606935/7606935-fig-5-source-small.gif
+![](https://ieeexplore.ieee.org/mediastore_new/IEEE/content/media/7592497/7606880/7606935/7606935-fig-5-source-small.gif)
 
 
 
