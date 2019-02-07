@@ -17,7 +17,7 @@ The braille embosser is a printer attached to a computer which is used to produc
  
 
 Braille translation software converts printed text into braille. Translated text may then be printed for the student using a braille embosser (braille printer). Commonly used products include Duxbury Braille Translator, MegaDots, and Braille 2000.
-http://enabled.in/wp/wp-content/uploads/2015/03/duxbury-systems-dbt-braille-software.jpg
+![](http://enabled.in/wp/wp-content/uploads/2015/03/duxbury-systems-dbt-braille-software.jpg)
 ### 4.Electronic Braille Note Takers
 Electronic braille note taking devices, like this one from Freedom Scientific, may be used by a student to take notes in class using either a Braille or standard (QWERTY) keyboard. Those notes may then be transferred to a computer for storage, or printed in either braille or print formats. Many note taking devices have word processors, appointment calendars, calculators or clocks, and can do almost everything a computer can do. Some note taking devices have a speech program with braille input and some also feature a refreshable braille display. The note taking devices generally are the size of a book and are easily carried and used by the student. Note Takers are available from a wide range of distributors including those who specialize in products for people who are blind (and will be able to provide follow up customer service) as well as from Amazon
 https://www.quantumrlv.com.au/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/e/l/elbrailleg2_small__1.png
