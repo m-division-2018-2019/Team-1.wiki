@@ -92,6 +92,12 @@ Have a look at the code given below. Just copy and paste the code in Arduino IDE
 ### Connecting the Arduino
 Now, it is time to connect your Arduino with the Solenoid Actuator with the help of the breadboard along with the relay. I will simply explain the concept of connecting Solenoid Actuator to Raspberry Pi without the relay. It is a must to connect the relay with Solenoid Actuator to get an efficient output. Connect the pins, as shown in the images given below.
 https://csharpcorner-mindcrackerinc.netdna-ssl.com/article/braille-language-using-arduino/Images/arduinooo.jpg
+## Concept Design
+Important design criteria for refreshable braille displays is cost effectiveness, reliability, and low maintenance. This paper presents a concept design of a linear refreshable braille display that uses electro-cutaneous stimulations to induce the perception of braille characters on the fingertip. Such a device does not have any actuators, and therefore wear and the cost of maintenance is at a minimum. The proposed device is a hybrid of an EC based device [12] and a linear refreshable braille display [9]. The display consists of 8 cells comprising of 6 dots each, set linearly. Fig. 5 shows the architecture of the design. The circuit modulates pulsed inputs at the base of transistors; in turn, these transistors drive a combination of diodes, inductors, and capacitors to generate current spikes at the fingertip-the fingertip acts as the load. To prevent high currents from flowing through the body upon activation of multiple dots, the signals are generated out of sync. This asynchronization is sufficient to prevent accumulation of charge, yet subtle enough to be indistinguishable to the brain, thus simulating the feeling of a set braille cell. Furthermore, a safety circuit is included which shuts down the device in case of any malfunction.
+
+Such a device was manufactured and tested on 20 able-bodied individuals. 18 of the 20 individuals were able to distinguish between the distinct dots of the braille cells.
+
+The device demonstrated a turn-on delay time of 14ns and a turn-off delay time of 50ns [22]. It required only 12V to operate and the manufacturing cost of each dot was $0.80. Table 2 shows the comparison between electro-cutaneous stimulations and conventional actuating techniques.
 
 
 
