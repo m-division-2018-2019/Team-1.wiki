@@ -18,6 +18,23 @@ https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjpLBcWykEXq46mYC_ACyLc7Bz
 
 Braille translation software converts printed text into braille. Translated text may then be printed for the student using a braille embosser (braille printer). Commonly used products include Duxbury Braille Translator, MegaDots, and Braille 2000.
 http://enabled.in/wp/wp-content/uploads/2015/03/duxbury-systems-dbt-braille-software.jpg
+### 4.Electronic Braille Note Takers
+Electronic braille note taking devices, like this one from Freedom Scientific, may be used by a student to take notes in class using either a Braille or standard (QWERTY) keyboard. Those notes may then be transferred to a computer for storage, or printed in either braille or print formats. Many note taking devices have word processors, appointment calendars, calculators or clocks, and can do almost everything a computer can do. Some note taking devices have a speech program with braille input and some also feature a refreshable braille display. The note taking devices generally are the size of a book and are easily carried and used by the student. Note Takers are available from a wide range of distributors including those who specialize in products for people who are blind (and will be able to provide follow up customer service) as well as from Amazon
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
