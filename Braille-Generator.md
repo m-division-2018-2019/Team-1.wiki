@@ -91,6 +91,7 @@ Have a look at the code given below. Just copy and paste the code in Arduino IDE
 57.	}  
 ### Connecting the Arduino
 Now, it is time to connect your Arduino with the Solenoid Actuator with the help of the breadboard along with the relay. I will simply explain the concept of connecting Solenoid Actuator to Raspberry Pi without the relay. It is a must to connect the relay with Solenoid Actuator to get an efficient output. Connect the pins, as shown in the images given below.
+https://csharpcorner-mindcrackerinc.netdna-ssl.com/article/braille-language-using-arduino/Images/arduinooo.jpg
 
 
 
