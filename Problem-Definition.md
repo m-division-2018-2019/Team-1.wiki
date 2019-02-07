@@ -1,2 +1,2 @@
-|--------------|-------------------|-----------------|
-|Questions such as|
+|Questions such as|answers|THIS QUESTION HELPS DESIGNER TO |
+|-----------------|---------|---------------------|
