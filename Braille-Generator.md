@@ -13,6 +13,12 @@ http://www.flying-blind.com/images/238.jpg
 
 The braille embosser is a printer attached to a computer which is used to produce a braille copy of text. A braille embosser may also be attached to braille note taking devices for the same purpose. With the use of a braille embosser, a student is able to print a braille copy of his or her personal notes and written work. The embossers require heavy-weight paper and most models print on just one side. Interpoint printers emboss braille on both sides of the page, conserving paper, but are much more expensive. Smaller volume production embossers are less expensive than larger volume production models. In order to translate a computer file into a braille document, it is necessary to also purchase a braille translation program.
 https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjpLBcWykEXq46mYC_ACyLc7BzAOp52kkrfOof2J8melXB-q1cvA
+### 3.Braille Translation Software
+ 
+
+Braille translation software converts printed text into braille. Translated text may then be printed for the student using a braille embosser (braille printer). Commonly used products include Duxbury Braille Translator, MegaDots, and Braille 2000.
+________________________________________
+
 
 
 
