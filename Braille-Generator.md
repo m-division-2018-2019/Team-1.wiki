@@ -89,6 +89,8 @@ Have a look at the code given below. Just copy and paste the code in Arduino IDE
 55.	        //the same way use all the 26 patterns and control the pins to get braille patterns for all the 26 letters.  
 56.	    }  
 57.	}  
+### Connecting the Arduino
+Now, it is time to connect your Arduino with the Solenoid Actuator with the help of the breadboard along with the relay. I will simply explain the concept of connecting Solenoid Actuator to Raspberry Pi without the relay. It is a must to connect the relay with Solenoid Actuator to get an efficient output. Connect the pins, as shown in the images given below.
 
 
 
