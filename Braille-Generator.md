@@ -17,7 +17,7 @@ https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjpLBcWykEXq46mYC_ACyLc7Bz
  
 
 Braille translation software converts printed text into braille. Translated text may then be printed for the student using a braille embosser (braille printer). Commonly used products include Duxbury Braille Translator, MegaDots, and Braille 2000.
-________________________________________
+http://enabled.in/wp/wp-content/uploads/2015/03/duxbury-systems-dbt-braille-software.jpg
 
 
 
