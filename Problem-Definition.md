@@ -1,4 +1,4 @@
-|SI.NO|Questions such as|Answers|This Question Helps Designer To |
+|SI.NO|QUESTIONS SUCH AS|ANSWERS|This QUESTION HELPS DESIGNER TO |
 |-----|-------------------|---------------------|----------|
 |1|What are your primary requirements?|The Braille Generator Should Be Strong Enough|Objective|
 |2|What is the weight of the Machine|Lightweight(Approx 1.2 kg)|Objective|
