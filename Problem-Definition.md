@@ -24,15 +24,13 @@
 
 
 ## 1.1 Prepare a list of Design Objectives
-1.The machine should be affordable.
-
-2.The machine should be strong enough.
-
-3.The machine should have good battery backup.
-
-4.It should give maximum output per minute.
-
-5.It should take the input easily.
+|SI.NO|Objectives|
+|-----|----------|
+|1|The machine should be affordable.|
+|2|The machine should be strong enough|
+|3|The machine should have good battery backup.|
+|4|It should give maximum output per minute.|
+|5|It should take the input easily.|
 
 
 
@@ -53,13 +51,12 @@ priorities among various objective is set through a technique called Pair Wise C
 
 ## Rank the objectives in order decreasing value of importance
 
-1.User-interaction
-
-2.Affordable
-
-3.Safety
-
-4.Rugged
+|SI.NO|Rank OF Objectives|
+|-----|------------------|
+|1|User-interaction|
+|2|Affordable|
+|3|Safety|
+|4|Rugged|
 
 ## Problem Definition version 1.1
 
@@ -68,11 +65,11 @@ priorities among various objective is set through a technique called Pair Wise C
 
 ## Identify Constraints
 
-1.Cost of braille generator should not exceed Rs.4500.
-
-2.The project should be completed within 2 months.
-
-3.The dimension of braille dots should be greater than 1.44mm in diammeter and 0.48mm in height.
+|SI.NO|Constraints|
+|-----|-----------|
+|1|Cost of braille generator should not exceed Rs.4500.|
+|2|The project should be completed within 2 months.|
+|3|The dimension of braille dots should be greater than 1.44mm in diammeter and 0.48mm in height.|
 
 ## Problem Definition version 1.2
 
@@ -82,9 +79,10 @@ priorities among various objective is set through a technique called Pair Wise C
 
 ## Identify Functions
 
-1.The product should convert the given input into braille script.
-
-2.The machine must be easily  accessed by smartphone.
+|SI.NO|Functions|
+|-----|---------|
+|1|The product should convert the given input into braille script.|
+|2|The machine must be easily  accessed by smartphone.|
 
 
 
