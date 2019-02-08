@@ -1,3 +1,9 @@
+## Designers: Sumit Kumar,C.S.Sundareshan,Usha Kamble,K N Keerthi
+
+## Clients:KLE Technological University
+
+## Users:The Blind People
+
 |SI.NO|QUESTIONS SUCH AS|ANSWERS|This QUESTION HELPS DESIGNER TO |
 |-----|-------------------|---------------------|----------|
 |1|What are your primary requirements?|Should be Rigid|Objective|
