@@ -16,5 +16,19 @@
 |3|The machine should convert one language(English) and Digits into Braille Script.|
 # FUNCTIONAL TREE
 ![image](https://user-images.githubusercontent.com/47138831/52912197-1fd4b500-32d4-11e9-8892-8e40e4dee2f6.png)
+# USER INTERACTION - SYSTEM BEHAVIOUR TABLE
+|Step No|User Action | System Behaviour|
+|-------|---------------------|-----------------|
+|1|Turn on the machine|--|
+|2|Gives the input|--|
+|3|--|Check the validity of input|
+|4|--|Then convert the input into braille script |
+|5|--|Display of Braille using solenoid |
+|6|--|Gives the Indication to the user at the end.|
+|7|Turn off the machine|--|
 # GLASS BOX REPRESENTATION
+![image](https://user-images.githubusercontent.com/47138831/52913730-06893400-32e7-11e9-8b08-d69e9c20c6c0.png)
+# MORPHOLOGICAL CHART
+|Function  |  Means 1   | Means 2  | Means 3  | Means 4 |
+|----------|------------|----------|----------|---------|
 
