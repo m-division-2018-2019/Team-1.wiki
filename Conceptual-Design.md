@@ -27,8 +27,5 @@
 |6|--|Gives the Indication to the user at the end.|
 |7|Turn off the machine|--|
 # GLASS BOX REPRESENTATION
-![image](https://user-images.githubusercontent.com/47138831/52913730-06893400-32e7-11e9-8b08-d69e9c20c6c0.png)
-# MORPHOLOGICAL CHART
-|Function  |  Means 1   | Means 2  | Means 3  | Means 4 |
-|----------|------------|----------|----------|---------|
-
+|Function|   Means 1 |     Means 2     |  Means 3    |   Means 4    |
+|--------|-----------|-----------------|-------------|--------------|
