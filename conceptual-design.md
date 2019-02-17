@@ -16,3 +16,5 @@
 |3|The machine should convert one language(English) and Digits into Braille Script.|
 # FUNCTIONAL TREE
 ![image](https://user-images.githubusercontent.com/47138831/52912197-1fd4b500-32d4-11e9-8892-8e40e4dee2f6.png)
+# GLASS BOX REPRESENTATION
+
