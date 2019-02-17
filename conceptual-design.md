@@ -9,3 +9,9 @@
 # BLACK BOX REPRESENTATION
 ## ![](https://user-images.githubusercontent.com/47138831/52910575-65d34e00-32bf-11e9-9420-120657584556.png)
 # LIST OF FUNCTION OF THE SYSTEM
+|SI.NO|Functions|
+|-----|---------|
+|1|The product should convert the given input into braille script.|
+|2|The machine must be easily  accessed by smartphone.|
+|3|The machine should convert one language(English) and Digits into Braille Script.|
+# FUNCTIONAL TREE
