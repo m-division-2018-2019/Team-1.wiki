@@ -89,6 +89,7 @@ priorities among various objective is set through a technique called Pair Wise C
 |-----|---------|
 |1|The product should convert the given input into braille script.|
 |2|The machine must be easily  accessed by smartphone.|
+|3|The machine should convert one language(English) and Digits into Braille Script.|
 
 
 
