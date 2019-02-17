@@ -27,5 +27,7 @@
 |6|--|Gives the Indication to the user at the end.|
 |7|Turn off the machine|--|
 # GLASS BOX REPRESENTATION
+
+# MORPHOLOGICAL CHART
 |Function|   Means 1 |     Means 2     |  Means 3    |   Means 4    |
 |--------|-----------|-----------------|-------------|--------------|
