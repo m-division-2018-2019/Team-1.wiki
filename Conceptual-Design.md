@@ -32,3 +32,9 @@
 # MORPHOLOGICAL CHART
 |Function|   Means 1|     Means 2    |  Means 3   |   Means 4   |
 |--------|-----------|-----------------|-------------|--------------|
+
+
+
+
+## Design 1
+![image](https://user-images.githubusercontent.com/47138831/52970827-46c9de80-33db-11e9-8f39-5c1a150bd587.png)
