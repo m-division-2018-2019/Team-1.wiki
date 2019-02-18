@@ -32,7 +32,9 @@
 # MORPHOLOGICAL CHART
 |Function|   Means 1|     Means 2    |  Means 3   |   Means 4   |
 |--------|-----------|-----------------|-------------|--------------|
-
+|Generation of braille scipt|It converts text into braille script|
+|Accessebility|Can be Both access by smartphone and Computer|
+|Number of language|one language(English) and digits|
 
 
 
