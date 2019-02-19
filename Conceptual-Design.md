@@ -15,7 +15,7 @@
 |2|The machine must be easily  accessed by smartphone.|
 |3|The machine should convert one language(English) and Digits into Braille Script.|
 # FUNCTIONAL TREE
-
+![image](https://user-images.githubusercontent.com/47138831/53008548-a538a080-345f-11e9-877f-2a1592d0407f.png)
 # USER INTERACTION - SYSTEM BEHAVIOUR TABLE
 |Step No|User Action | System Behaviour|
 |-------|---------------------|-----------------|
