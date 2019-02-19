@@ -42,5 +42,4 @@
 ![image](https://user-images.githubusercontent.com/47138831/52970827-46c9de80-33db-11e9-8f39-5c1a150bd587.png)
 ## Design 2
 ![image](https://user-images.githubusercontent.com/47137892/52999543-18381c00-344c-11e9-8347-9f7467240f28.png)
-## Design 3
-![image](https://user-images.githubusercontent.com/47137892/53001233-28ea9100-3450-11e9-879a-3fa520bce3b7.png)
+
