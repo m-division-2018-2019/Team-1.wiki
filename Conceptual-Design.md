@@ -32,9 +32,12 @@
 # MORPHOLOGICAL CHART
 |Function|   Means 1|     Means 2    |  Means 3   |   Means 4   |
 |--------|-----------|-----------------|-------------|--------------|
-|Generation of braille scipt|It converts text into braille script|it will print the braille words by pressing pins| it will print braille script by pressing knobs|
-|Accessebility|Can be Both accessed by smartphone and Computer|it will work in the presence of electricity only we can't connect this to other devices|can be accessed by computer only|
-|Number of language|one language(English) and digits|one language(English)| one language(english)
+|Accepting input|Key Board,Mobile|key board,Mobile|
+|Generation of Braille|Through solenoid|Using Dot|
+|Accessibility|Computer,Smartphone,usb cables|Computer,Smarthphone,wifi,Bluetooth|
+|Indication|Beep Sound|Vibration|
+
+
 
 
 
