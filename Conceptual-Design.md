@@ -32,9 +32,9 @@
 # MORPHOLOGICAL CHART
 |Function|   Means 1|     Means 2    |  Means 3   |   Means 4   |
 |--------|-----------|-----------------|-------------|--------------|
-|Generation of braille scipt|It converts text into braille script|it will print the braille words by pressing pins
-|Accessebility|Can be Both access by smartphone and Computer|it will work in the presence of electricity only we can't connect this to other devices
-|Number of language|one language(English) and digits|one language(English)
+|Generation of braille scipt|It converts text into braille script|it will print the braille words by pressing pins| it will print braille script by pressing knobs|
+|Accessebility|Can be Both accessed by smartphone and Computer|it will work in the presence of electricity only we can't connect this to other devices|can be accessed by computer only|
+|Number of language|one language(English) and digits|one language(English)| one language(english)
 
 
 
@@ -42,3 +42,5 @@
 ![image](https://user-images.githubusercontent.com/47138831/52970827-46c9de80-33db-11e9-8f39-5c1a150bd587.png)
 ## Design 2
 ![image](https://user-images.githubusercontent.com/47137892/52999543-18381c00-344c-11e9-8347-9f7467240f28.png)
+## Design 3
+![image](https://user-images.githubusercontent.com/47137892/53001233-28ea9100-3450-11e9-879a-3fa520bce3b7.png)
