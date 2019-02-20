@@ -20,4 +20,14 @@
 ## Justification of PUGH Chart:
 |Design No|Objective|Score given|Justification|
 |---------|---------|-----------|-------------|
+|     |Safety|  |                |
+|     |Ease of use|   |         |
+|  1   |Portability|    |         |
+|     |Use of standard part|    |     |
+|     |Cost|          |     |
+|   2  |Safety|    |     |
+|     | Ease of use|   |   |
+|     |Portability|    |    |
+|     |Use of standard part|    |   |
+|     |Cost|     |       |
  
