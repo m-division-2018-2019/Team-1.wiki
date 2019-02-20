@@ -30,4 +30,8 @@
 |     |Portability|    |    |
 |     |Use of standard part|    |   |
 |     |Cost|     |       |
- 
+|3  | Safety|    |       |
+|   |Ease of use|    |    |
+|    |Portability|     |     |
+|     |Use of standard parts|    |     |
+|  |Cost|       |        |
