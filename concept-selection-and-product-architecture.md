@@ -1,0 +1,1 @@
+# Assign weightage for the stated objectives:
