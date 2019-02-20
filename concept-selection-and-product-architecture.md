@@ -35,3 +35,9 @@
 |    |Portability|     |     |
 |     |Use of standard parts|    |     |
 |  |Cost|       |        |
+| 4  |Safety|   |    |
+|   |Ease of use|     |     |
+|    |Portability|    |     |
+|     |Use of standard parts|    |    |
+|     |Cost|    |     |
+## Selected design:
