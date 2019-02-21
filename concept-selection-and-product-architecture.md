@@ -21,7 +21,7 @@
 |Design No|Objective|Score given|Justification|
 |---------|---------|-----------|-------------|
 |     |Safety|  |                |
-|     |Ease of use|   |         |
+|     |Ease of use|   |         |## # ## ### # 
 |  1   |Portability|    |         |
 |     |Use of standard part|    |     |
 |     |Cost|          |     |
@@ -41,3 +41,37 @@
 |     |Use of standard parts|    |    |
 |     |Cost|    |     |
 ## Selected design:
+## Identified list of subsystems:
+|sl.no|sub system name|
+|-----|---------------|
+|1||
+|2||
+|3||
+|4||
+## system interaction details table(for all the subsystem):
+## sub system 1
+|     |sub system 2|sub system 3|sub system 4|
+|-----|------------|------------|------------|
+|energy interaction||||
+|data interaction||||
+|materiel interaction|||
+|spatial interaction||||
+## explanation:
+## subsystem 2
+|       |sub system 1|sub system 3|sub system 4|
+|-------|------------|------------|------------|
+|energy interaction||||
+|data interaction||||
+|materiel interaction|||
+|spatial interaction||||
+## explanation:
+## sub system 3
+|      |sub system 1|sub system 2|sub system 4|
+|------|------------|------------|------------|
+|energy interaction||||
+|data interaction||||
+|materiel interaction|||
+|spatial interaction||||
+## explanation:
+
+
