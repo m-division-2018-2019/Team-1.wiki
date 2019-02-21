@@ -32,7 +32,7 @@
 # MORPHOLOGICAL CHART
 |Function|   Means 1|     Means 2    |  Means 3   |   Means 4   |
 |--------|-----------|-----------------|-------------|--------------|
-|Accepting input|Key Board,Mobile|key board,Mobile|
+|Accepting input|Key Board,Mobile|key board,Mobile|key board, mobile|
 |Generation of Braille|Through solenoid|Using Dot|
 |Accessibility|Computer,Smartphone,usb cables|Computer,Smarthphone,wifi,Bluetooth|
 |Indication|Beep Sound|Vibration|
