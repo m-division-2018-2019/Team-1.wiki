@@ -45,16 +45,17 @@
 |SI.no|sub system name|
 |-----|---------------|
 |1|Accepting the input from user|
-|2|Generating the Braille script|
-|3|Indication of Braille Script|
+|2|Validating the input||
+|3|Generating the Braille script|
+|4|Indication of Braille Script|
 ## system interaction details table(for all the subsystem):
 ## sub system 1
 |     |sub system 2|sub system 3|sub system 4|
 |-----|------------|------------|------------|
-|energy interaction||||
-|data interaction||||
-|materiel interaction|||
-|spatial interaction||||
+|energy interaction|0|0|0|
+|data interaction|1|1|1|
+|materiel interaction|1|0|0|
+|spatial interaction|1|1|1|
 ## explanation:
 ## subsystem 2
 |       |sub system 1|sub system 3|sub system 4|
