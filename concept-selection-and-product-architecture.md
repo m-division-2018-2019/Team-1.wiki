@@ -9,13 +9,13 @@
 # PUGH Chart:
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |----------|---------|--------|--------|--------|--------|
-|Safety|     8       |          |  Datum     |         |    |
-|Ease of use| 9    |      |  Datum   |       |
-|Portability| 8 |   |Datum     |    |
-|Use of standard parts| 8  |    |Datum    |     |
-|Cost| 7  |     |Datum      |     |
-|+Score|    |     |0    |     |
-|-Score|     |     |0     |      |
+|Safety|     8       |  +        |  Datum     |  +       | +   |
+|Ease of use| 9    |   +  |  Datum   |  +     |+|
+|Portability| 8 | +  |Datum     | +   |-|
+|Use of standard parts| 8  |  +  |Datum    | +    |-|
+|Cost| 7  |   +  |Datum      |   -  |-|
+|+Score|    |  5   |0    |  4  | 2|
+|-Score|     | 0    |0     | 1     | 3|
 |Total|     |     |  0   |     |
 ## Justification of PUGH Chart:
 |Design No|Objective|Score given|Justification|
