@@ -1,22 +1,22 @@
 # Assign weightage for the stated objectives:
 |objectives|weightage|
 |----------|---------|
-|safety||
-|ease of use|    |
-|portability|    |
-|use of standard parts|   |
-|cost|     |
+|safety|8|
+|ease of use| 9   |
+|portability|   8 |
+|use of standard parts|8  |
+|cost|  7   |
 # PUGH Chart:
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |----------|---------|--------|--------|--------|--------|
-|Safety|            |          |       |         |
-|Ease of use|     |      |     |       |
-|Portability|  |   |     |    |
-|Use of standard parts|   |    |    |     |
-|Cost|   |     |      |     |
-|+Score|    |     |    |     |
-|-Score|     |     |     |      |
-|Total|     |     |     |     |
+|Safety|            |          |  Datum     |         |    |
+|Ease of use|     |      |  Datum   |       |
+|Portability|  |   |Datum     |    |
+|Use of standard parts|   |    |Datum    |     |
+|Cost|   |     |Datum      |     |
+|+Score|    |     |0    |     |
+|-Score|     |     |0     |      |
+|Total|     |     |  0   |     |
 ## Justification of PUGH Chart:
 |Design No|Objective|Score given|Justification|
 |---------|---------|-----------|-------------|
