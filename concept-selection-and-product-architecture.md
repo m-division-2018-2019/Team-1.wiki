@@ -42,12 +42,11 @@
 |     |Cost|    |     |
 ## Selected design:
 ## Identified list of subsystems:
-|sl.no|sub system name|
+|SI.no|sub system name|
 |-----|---------------|
-|1||
-|2||
-|3||
-|4||
+|1|Accepting the input from user|
+|2|Generating the Braille script|
+|3|Indication of Braille Script|
 ## system interaction details table(for all the subsystem):
 ## sub system 1
 |     |sub system 2|sub system 3|sub system 4|
