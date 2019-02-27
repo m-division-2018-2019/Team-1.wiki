@@ -11,12 +11,12 @@
 |----------|---------|--------|--------|--------|--------|
 |Safety|     8       |  +        |  Datum     |  +       | +   |
 |Ease of use| 9    |   +  |  Datum   |  +     |+|
-|Portability| 8 | +  |Datum     | +   |-|
+|Portability| 8 | - |Datum     | -   |-|
 |Use of standard parts| 8  |  +  |Datum    | +    |-|
 |Cost| 7  |   +  |Datum      |   -  |-|
 |+Score|    |  5   |0    |  4  | 2|
-|-Score|     | 0    |0     | 1     | 3|
-|Total|     |     |  0   |     |
+|-Score|     | 0    |0     | 2     | 3|
+|Total|     | 24    |  0   |  10   |-6|
 ## Justification of PUGH Chart:
 |Design No|Objective|Score given|Justification|
 |---------|---------|-----------|-------------|
