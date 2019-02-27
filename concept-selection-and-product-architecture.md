@@ -60,18 +60,18 @@
 ## subsystem 2
 |       |sub system 1|sub system 3|sub system 4|
 |-------|------------|------------|------------|
-|energy interaction||||
-|data interaction||||
-|materiel interaction|||
-|spatial interaction||||
+|energy interaction|1|0|0|
+|data interaction|1|1|0|
+|materiel interaction|1|0|0|
+|spatial interaction|1|0|0|
 ## explanation:
 ## sub system 3
 |      |sub system 1|sub system 2|sub system 4|
 |------|------------|------------|------------|
-|energy interaction||||
-|data interaction||||
-|materiel interaction|||
-|spatial interaction||||
+|energy interaction|0|0|0|1|
+|data interaction|1|1|1|1|
+|materiel interaction|1|0|1|
+|spatial interaction|1|0|1|
 ## explanation:
 
 
