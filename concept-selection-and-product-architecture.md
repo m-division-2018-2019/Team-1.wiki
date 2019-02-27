@@ -9,11 +9,11 @@
 # PUGH Chart:
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |----------|---------|--------|--------|--------|--------|
-|Safety|            |          |  Datum     |         |    |
-|Ease of use|     |      |  Datum   |       |
-|Portability|  |   |Datum     |    |
-|Use of standard parts|   |    |Datum    |     |
-|Cost|   |     |Datum      |     |
+|Safety|     8       |          |  Datum     |         |    |
+|Ease of use| 9    |      |  Datum   |       |
+|Portability| 8 |   |Datum     |    |
+|Use of standard parts| 8  |    |Datum    |     |
+|Cost| 7  |     |Datum      |     |
 |+Score|    |     |0    |     |
 |-Score|     |     |0     |      |
 |Total|     |     |  0   |     |
