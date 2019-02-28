@@ -40,7 +40,7 @@
 |    |Portability|    |     |
 |     |Use of standard parts|    |    |
 |     |Cost|    |     |
-## Selected design:
+## Selected design:Design 1
 ## Identified list of subsystems:
 |SI.no|sub system name|
 |-----|---------------|
