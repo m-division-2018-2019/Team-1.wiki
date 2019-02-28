@@ -74,4 +74,5 @@
 |spatial interaction|1|0|1|
 ## explanation:
 
+![component hierarchy](https://user-images.githubusercontent.com/47137892/53534278-20ffb080-3b24-11e9-99b4-c6d352d2ac3d.png)
 
