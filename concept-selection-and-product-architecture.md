@@ -21,7 +21,7 @@
 |Design No|Objective|Score given|Justification|
 |---------|---------|-----------|-------------|
 |     |Safety|  |                |
-|     |Ease of use|   |         |## # ## ### # 
+|     |Ease of use|   |         |
 |  1   |Portability|    |         |
 |     |Use of standard part|    |     |
 |     |Cost|          |     |
@@ -52,27 +52,25 @@
 ## sub system 1
 |     |sub system 2|sub system 3|sub system 4|
 |-----|------------|------------|------------|
-|energy interaction|0|0|0|
 |data interaction|1|1|1|
-|materiel interaction|1|0|0|
+|material interaction|1|0|0|
 |spatial interaction|1|1|1|
-## explanation:
+## explanation: As there must be data transfer throughout the system for functioning hence , all the subsystem are inter-linked.
+
 ## subsystem 2
 |       |sub system 1|sub system 3|sub system 4|
 |-------|------------|------------|------------|
-|energy interaction|1|0|0|
 |data interaction|1|1|0|
-|materiel interaction|1|0|0|
+|material interaction|1|0|0|
 |spatial interaction|1|0|0|
-## explanation:
+## explanation: Since the working body must be connected to processing unit, spatial interaction is achieved.
 ## sub system 3
 |      |sub system 1|sub system 2|sub system 4|
 |------|------------|------------|------------|
-|energy interaction|0|0|0|1|
 |data interaction|1|1|1|1|
-|materiel interaction|1|0|1|
+|material interaction|1|0|1|
 |spatial interaction|1|0|1|
-## explanation:
+## explanation:r45
 
 ![component hierarchy](https://user-images.githubusercontent.com/47137892/53534278-20ffb080-3b24-11e9-99b4-c6d352d2ac3d.png)
 
