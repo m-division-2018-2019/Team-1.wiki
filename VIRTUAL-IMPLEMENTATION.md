@@ -7,4 +7,4 @@
 |2| Bread board| Plastic| 175mm long,67mm wide,8mm thick| 1|-|
 |3| IRF540|N-Channel power Metal Oxide Silicon Field Effect Transistor (MOSFET)| N-channel,3pins,power MOSFET|  |-|
 |4|Push-pull solenoid| copper wire with an armature| 6-40 ohms,10 W,chassis mount| 6 | -|
-|5|
+|5|Piezo buzzer|   |5V , 40mA| 1| -|     
