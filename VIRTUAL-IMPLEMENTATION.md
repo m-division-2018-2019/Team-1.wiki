@@ -1,5 +1,7 @@
 # Flow Chart
 ![image](https://user-images.githubusercontent.com/47138831/54589911-f3d05f00-4a4c-11e9-982b-98709bdbf943.png)
+
+# Circuit Diagram
 # BILL OF MATERIALS (BOM)
 | SL NO.|PART NAME|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
   |------|----------|-------------------------------------------|---------------------|-----------------|----------------------------|
